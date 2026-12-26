@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:06:26+08:00",
+  "updatedAt": "2026-12-26T09:04:24+08:00",
   "events": [
     {
       "title": "1月加息概率升至83.8%",
@@ -232,6 +232,214 @@
       "importance": 38,
       "impact": 28,
       "reason": "单一交易所的主动买盘转强，全市场持续性待观察。"
+    },
+    {
+      "title": "美国核心PCE通胀升至3.4%，三季度GDP终值增长4.3%",
+      "label": "核心通胀升至3.4%",
+      "summary": "11月核心PCE同比从3.3%升至3.4%，整体PCE同比从3.9%降至3.8%。同期公布的三季度实际GDP环比折年率维持4.3%，两项数据影响相互重叠。",
+      "source": "美国经济分析局",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026/",
+      "kind": "官方公布",
+      "time": 1798032600000,
+      "stamp": 1798247064000,
+      "bias": 0,
+      "score": 47,
+      "reliability": 100,
+      "importance": 52,
+      "impact": 42,
+      "reason": "通胀仍有压力，整体与核心指标方向相反。"
+    },
+    {
+      "title": "CME FedWatch的1月加息概率升至约85%",
+      "label": "1月加息概率约85%",
+      "summary": "路透转引CME FedWatch，1月加息25基点的概率约85%，前次报道为82.7%。12月25日财联社转引仍为85%，尚未形成连续上调。",
+      "source": "路透社",
+      "link": "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/",
+      "kind": "媒体转引",
+      "time": 1798033432000,
+      "stamp": 1798247064000,
+      "bias": -1,
+      "score": 67,
+      "reliability": 90,
+      "importance": 76,
+      "impact": 72,
+      "reason": "期限相同的加息预期回升，融资成本压力延续。"
+    },
+    {
+      "title": "中国拟扩大挖矿监管范围，涵盖矿机生产销售和矿池运营",
+      "label": "拟将矿机产销纳入挖矿监管",
+      "summary": "国家发展改革委12月22日发布征求意见稿，涉及矿机生产、销售、储存、维修及矿池运营等。征求意见至2027年1月21日，尚未定稿。图示采用央视网报道时间。",
+      "source": "央视网",
+      "link": "https://finance.cctv.cn/2026/12/24/ARTIPqL9CqujuU7PfQmwlgeW261224.shtml",
+      "kind": "补充报道",
+      "time": 1798077600000,
+      "stamp": 1798247064000,
+      "bias": 0,
+      "score": 20,
+      "reliability": 60,
+      "importance": 38,
+      "impact": 28,
+      "reason": "可能影响设备供应，实施范围尚未确定。"
+    },
+    {
+      "title": "俄储蓄银行开放卢布买入和卖出BTC、ETH",
+      "label": "俄储行开放比特币交易",
+      "summary": "俄罗斯储蓄银行向客户开放安卓端及网页版加密资产交易。客户须先通过测试，暂不支持与外部钱包互转。",
+      "source": "国际文传电讯社",
+      "link": "https://www.interfax.ru/business/1138638",
+      "kind": "银行公告报道",
+      "time": 1798095720000,
+      "stamp": 1798247064000,
+      "bias": 1,
+      "score": 20,
+      "reliability": 60,
+      "importance": 38,
+      "impact": 28,
+      "reason": "法币购买渠道增加，尚未披露净买入量。"
+    },
+    {
+      "title": "特朗普再度威胁伊朗，未公布新一轮空袭计划",
+      "label": "特朗普再向伊朗发出威胁",
+      "summary": "特朗普在平安夜回应记者时警告伊朗领导层，但未公布采取新军事行动的时间表。言辞变化不等于下达作战命令。",
+      "source": "耶路撒冷邮报",
+      "link": "https://www.jpost.com/international/article-919334",
+      "kind": "会后报道",
+      "time": 1798152060000,
+      "stamp": 1798247064000,
+      "bias": 0,
+      "score": 44,
+      "reliability": 60,
+      "importance": 78,
+      "impact": 68,
+      "reason": "地缘风险升温，尚无新军事命令。"
+    },
+    {
+      "title": "美国现货BTC ETF净流入2.817亿美元，全周转正",
+      "label": "美现货ETF周净流入760万",
+      "summary": "12月24日富达FBTC和贝莱德IBIT合计净流入2.765亿美元。全周4个交易日合计净流入760万美元，25日圣诞节休市。",
+      "source": "动区动趋",
+      "link": "https://www.blocktempo.com/us-bitcoin-spot-etf-christmas-eve-inflow-282m-weekly-positive/",
+      "kind": "完整数据报道",
+      "time": 1798176720000,
+      "stamp": 1798247064000,
+      "bias": 1,
+      "score": 31,
+      "reliability": 60,
+      "importance": 54,
+      "impact": 48,
+      "reason": "基金连续两个交易日净申购，周度需求刚转正。"
+    },
+    {
+      "title": "Deribit完成季度BTC期权交割",
+      "label": "季度BTC期权完成交割",
+      "summary": "Deribit公布的12月25日BTC交割价为49,697.15美元。季度合约到期后对冲仓位可以调整，名义金额不能当作现货卖单。",
+      "source": "Deribit",
+      "link": "https://www.deribit.com/api/v2/public/get_delivery_prices?index_name=btc_usd&count=10",
+      "kind": "交易所交割",
+      "time": 1798185600000,
+      "stamp": 1798247064000,
+      "bias": 0,
+      "score": 23,
+      "reliability": 60,
+      "importance": 42,
+      "impact": 34,
+      "reason": "合约按规则到期，方向取决于后续对冲。"
+    },
+    {
+      "title": "俄乌战争首轮节日停火期间双方互指违规",
+      "label": "俄乌启动48小时停火",
+      "summary": "俄乌于12月24日开始第一轮节日停火，双方仍指责对方违规，延长协议尚未达成。采用报道更新时间。",
+      "source": "路透社 · Investing.com",
+      "link": "https://www.investing.com/news/world-news/us-to-monitor-christmas-ceasefire-in-ukraine-kyiv-says-5103696",
+      "kind": "报道更新",
+      "time": 1798188157000,
+      "stamp": 1798247064000,
+      "bias": 1,
+      "score": 55,
+      "reliability": 60,
+      "importance": 94,
+      "impact": 88,
+      "reason": "短期冲突缓和，但期限仅48小时。"
+    },
+    {
+      "title": "Coinbase公司资金被盗，约8000万美元提款规模待核实",
+      "label": "Coinbase被盗金额待核",
+      "summary": "Coinbase确认公司资金被盗并称已修复问题，客户资金未受影响。链上分析师追踪到约8000万美元提款，平台未确认损失额或全部提款与事件有关。",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "kind": "媒体报道",
+      "time": 1798208640000,
+      "stamp": 1798247064000,
+      "bias": -1,
+      "score": 38,
+      "reliability": 60,
+      "importance": 68,
+      "impact": 58,
+      "reason": "平台确认公司资金受损，客户资产未受影响。"
+    },
+    {
+      "title": "伊朗威胁若战争重启将打击美国在中东的AI设施",
+      "label": "伊朗威胁打击美方AI设施",
+      "summary": "伊朗革命卫队发言人称，若美国再度发动军事打击，区域内美方AI设施将成为目标。这是附条件的威胁，尚未确认行动。",
+      "source": "Fox News",
+      "link": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "kind": "记者会报道",
+      "time": 1798226148000,
+      "stamp": 1798247064000,
+      "bias": 0,
+      "score": 44,
+      "reliability": 60,
+      "importance": 78,
+      "impact": 68,
+      "reason": "冲突升级可能影响科技资产，触发条件尚未发生。"
+    },
+    {
+      "title": "伊拉克武装称空袭驻科威特美军，战果待核",
+      "label": "伊拉克武装称袭击美军",
+      "summary": "伊拉克真主党旅称袭击了美军基地。科威特称无人机来自伊拉克境内，是否击中基地及损失尚待核实。",
+      "source": "路透社 · Investing.com",
+      "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+      "kind": "媒体报道",
+      "time": 1798230729000,
+      "stamp": 1798247064000,
+      "bias": -1,
+      "score": 55,
+      "reliability": 60,
+      "importance": 94,
+      "impact": 88,
+      "reason": "波斯湾安全风险上升，目标受损情况不明。"
+    },
+    {
+      "title": "基辅市长称48小时休战结束后遭导弹空袭",
+      "label": "基辅市长称遭导弹袭击",
+      "summary": "基辅市长称，俄乌首轮48小时节日休战结束后，导弹袭击了乌克兰首都。此前的短暂缓和未能持续。",
+      "source": "路透社",
+      "link": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/",
+      "kind": "媒体报道",
+      "time": 1798242159000,
+      "stamp": 1798247064000,
+      "bias": -1,
+      "score": 82,
+      "reliability": 90,
+      "importance": 94,
+      "impact": 88,
+      "reason": "战事恢复可能影响风险偏好，尚无能源供应中断证据。"
+    },
+    {
+      "title": "币安BTC现货主动买入额连续两日超过卖出额",
+      "label": "主动买盘连续两日占优",
+      "summary": "12月25日UTC全天，币安BTC/USDT现货主动买卖差为正4674万USDT，前一日为正6971万，缩减约33%。只统计这一交易对的成交。",
+      "source": "币安现货",
+      "link": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1798070400000&limit=2",
+      "kind": "日线截止",
+      "time": 1798243199999,
+      "stamp": 1798247064000,
+      "bias": 1,
+      "score": 20,
+      "reliability": 60,
+      "importance": 38,
+      "impact": 28,
+      "reason": "主动买盘仍占优，但力度回落。"
     }
   ],
   "macro": {
@@ -239,17 +447,41 @@
       [
         "2026-12-23",
         4.125
+      ],
+      [
+        "2026-12-24",
+        4.125
+      ],
+      [
+        "2026-12-26",
+        4.125
       ]
     ],
     "dxy": [
       [
         "2026-12-22",
         106.12
+      ],
+      [
+        "2026-12-23",
+        106.37
+      ],
+      [
+        "2026-12-24",
+        106.06
       ]
     ],
     "y2": [
       [
         "2026-12-22",
+        4.85
+      ],
+      [
+        "2026-12-23",
+        4.86
+      ],
+      [
+        "2026-12-24",
         4.85
       ]
     ],
@@ -263,40 +495,70 @@
       [
         "2026-12-21",
         -216.6
+      ],
+      [
+        "2026-12-22",
+        -77.3
+      ],
+      [
+        "2026-12-23",
+        19.8
+      ],
+      [
+        "2026-12-24",
+        281.7
       ]
     ],
     "jan": [
       [
         "2026-12-22",
         82.7
+      ],
+      [
+        "2026-12-23",
+        85
+      ],
+      [
+        "2026-12-24",
+        85
       ]
     ],
     "zq": [
       [
         "2026-12-22",
-        4.695,
+        4.685,
+        "ZQZ27"
+      ],
+      [
+        "2026-12-23",
+        4.71,
+        "ZQZ27"
+      ],
+      [
+        "2026-12-24",
+        4.71,
         "ZQZ27"
       ]
     ],
     "watch": [
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-01-27",
-        null,
-        null,
-        82.7,
-        "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html"
+        0,
+        15,
+        85,
+        "https://finance.eastmoney.com/a/202612253963728076.html"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-03-17",
-        null,
-        null,
-        null,
-        "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
+        0,
+        4,
+        96,
+        "https://finance.eastmoney.com/a/202612253963728076.html"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-04-28",
         null,
         null,
@@ -304,7 +566,7 @@
         "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-06-09",
         null,
         null,
@@ -312,7 +574,7 @@
         "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-07-28",
         null,
         null,
@@ -320,7 +582,7 @@
         "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-09-15",
         null,
         null,
@@ -328,7 +590,7 @@
         "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-10-27",
         null,
         null,
@@ -336,7 +598,7 @@
         "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-11-17",
         null,
         null,
@@ -346,67 +608,67 @@
     ],
     "futures": [
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-01-27",
         0,
-        14.2,
-        85.8,
+        11.8,
+        88.2,
         "https://www.investing.com/central-banks/fed-rate-monitor"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-03-17",
         0,
-        3.6,
-        96.4,
+        3.3,
+        96.7,
         "https://www.investing.com/central-banks/fed-rate-monitor"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-04-28",
         0,
-        2.4,
-        97.6,
+        2,
+        98,
         "https://www.investing.com/central-banks/fed-rate-monitor"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
         "2027-06-09",
-        0,
-        1.4,
-        98.6,
-        "https://www.investing.com/central-banks/fed-rate-monitor"
-      ],
-      [
-        "2026-12-23",
-        "2027-07-28",
-        null,
-        1.3,
-        98.8,
-        "https://www.investing.com/central-banks/fed-rate-monitor"
-      ],
-      [
-        "2026-12-23",
-        "2027-09-15",
-        0,
-        1.4,
-        98.6,
-        "https://www.investing.com/central-banks/fed-rate-monitor"
-      ],
-      [
-        "2026-12-23",
-        "2027-10-27",
         0,
         1.3,
         98.7,
         "https://www.investing.com/central-banks/fed-rate-monitor"
       ],
       [
-        "2026-12-23",
+        "2026-12-26",
+        "2027-07-28",
+        0,
+        1.1,
+        98.9,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ],
+      [
+        "2026-12-26",
+        "2027-09-15",
+        null,
+        1.1,
+        98.9,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ],
+      [
+        "2026-12-26",
+        "2027-10-27",
+        null,
+        1.1,
+        99,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ],
+      [
+        "2026-12-26",
         "2027-11-17",
-        0.5,
-        5,
-        94.6,
+        0.2,
+        3.6,
+        96.2,
         "https://www.investing.com/central-banks/fed-rate-monitor"
       ]
     ]
