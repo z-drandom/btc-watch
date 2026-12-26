@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:04:24+08:00",
+  "updatedAt": "2026-12-26T21:02:50.171+08:00",
   "events": [
     {
       "title": "1月加息概率升至83.8%",
@@ -440,6 +440,70 @@
       "importance": 38,
       "impact": 28,
       "reason": "主动买盘仍占优，但力度回落。"
+    },
+    {
+      "title": "俄国防部称空袭击中基辅一座热电厂",
+      "label": "俄称击中基辅热电厂",
+      "summary": "俄方通报了首轮节日休战结束后的打击目标，称该厂为军工企业供电。实际停产范围尚不明确。",
+      "source": "央视新闻 · 中国青年网",
+      "link": "https://news.youth.cn/gj/202612/t20261226_17034047.htm",
+      "kind": "媒体报道",
+      "time": 1798263060000,
+      "stamp": 1798290170171,
+      "bias": -1,
+      "score": 55,
+      "reliability": 60,
+      "importance": 94,
+      "impact": 88,
+      "reason": "俄方披露能源设施受袭，影响范围待确认。"
+    },
+    {
+      "title": "币安BTC永续8小时资金费率回升至0.008923%",
+      "label": "永续费率回升至0.0089%",
+      "summary": "北京时间16时结算费率从上一期的0.001982%回升至0.008923%，仍低于昨日同时段的0.010000%。",
+      "source": "币安合约",
+      "link": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1798243200000&limit=2",
+      "kind": "结算时间",
+      "time": 1798272000001,
+      "stamp": 1798290170171,
+      "bias": 0,
+      "score": 6,
+      "reliability": 60,
+      "importance": 12,
+      "impact": 8,
+      "reason": "多头持仓成本上升，不能据此确定新增仓位方向。"
+    },
+    {
+      "title": "伊朗海军称26日一艘油轮在霍尔木兹海峡以东触雷起火",
+      "label": "伊朗称又一油轮触雷",
+      "summary": "伊朗海军称，一艘油轮26日清晨进入限制海域后触雷起火。船舶身份、受损程度及对通行的影响尚待独立核实。",
+      "source": "证券时报 · 央视新闻",
+      "link": "https://egs.stcn.com/news/detail/2377829.html",
+      "kind": "媒体报道",
+      "time": 1798275240000,
+      "stamp": 1798290170171,
+      "bias": 0,
+      "score": 6,
+      "reliability": 60,
+      "importance": 12,
+      "impact": 8,
+      "reason": "航运受扰可能推升能源成本，未证实供应中断。"
+    },
+    {
+      "title": "币安BTC现货主动卖出额超过买入额3911万USDT",
+      "label": "现货净主动卖出3911万",
+      "summary": "北京时间09至21时，币安BTC/USDT现货主动买卖差从昨天同期的正5328万变为负3911万USDT。仅统计该交易对，不代表交易所提币。",
+      "source": "币安现货",
+      "link": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1798246800000&limit=12",
+      "kind": "统计窗口结束",
+      "time": 1798290000000,
+      "stamp": 1798290170171,
+      "bias": -1,
+      "score": 28,
+      "reliability": 60,
+      "importance": 52,
+      "impact": 42,
+      "reason": "现货成交由主动买入占优转为主动卖出占优。"
     }
   ],
   "macro": {
