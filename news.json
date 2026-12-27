@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:00:14.864+08:00",
+  "updatedAt": "2026-12-27T21:06:08.792+08:00",
   "events": [
     {
       "title": "1月加息概率升至83.8%",
@@ -568,6 +568,86 @@
       "importance": 52,
       "impact": 42,
       "reason": "两类市场全天主动卖出同时占优，后12小时现货已转回净买入。"
+    },
+    {
+      "title": "俄方称打击黑海货船和乌克兰电力设施",
+      "label": "俄称击中黑海货船",
+      "summary": "俄国防部称俄军在敖德萨附近击中一艘货船，并打击变压器厂及变电站。路透社未能独立核实战果。",
+      "source": "路透社",
+      "link": "https://www.reuters.com/world/russia-says-it-struck-cargo-vessel-near-ukraines-odesa-2026-12-27/",
+      "kind": "媒体报道",
+      "time": 1798356428000,
+      "stamp": 1798376761113,
+      "bias": 0,
+      "score": 9,
+      "reliability": 90,
+      "importance": 12,
+      "impact": 8,
+      "reason": "涉及黑海航运与供电，未核实贸易中断。"
+    },
+    {
+      "title": "以军空袭黎巴嫩东部贝卡地区",
+      "label": "以军空袭黎东部",
+      "summary": "路透社引述安全官员与目击者称，以军在发出疏散警告后对贝卡地区发动多轮空袭。",
+      "source": "路透社",
+      "link": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/",
+      "kind": "媒体报道",
+      "time": 1798362274000,
+      "stamp": 1798376761113,
+      "bias": -1,
+      "score": 82,
+      "reliability": 90,
+      "importance": 94,
+      "impact": 88,
+      "reason": "冲突升级可能抑制风险偏好。"
+    },
+    {
+      "title": "伊朗革命卫队称两艘油轮在霍尔木兹附近触雷起火",
+      "label": "伊朗称两油轮触雷",
+      "summary": "伊朗革命卫队海军称，两艘油轮27日清晨在转运原油时触雷起火。船舶损失及对通行的影响尚待独立确认。",
+      "source": "Iran International",
+      "link": "https://www.iranintl.com/en/202612274046",
+      "kind": "媒体报道",
+      "time": 1798365173105,
+      "stamp": 1798376761113,
+      "bias": 0,
+      "score": 6,
+      "reliability": 60,
+      "importance": 12,
+      "impact": 8,
+      "reason": "航运风险可能传导至油价，尚未核实供应中断。"
+    },
+    {
+      "title": "伊拉克任命海军与防空部队新指挥官",
+      "label": "伊拉克海军防空换帅",
+      "summary": "伊拉克国家通讯社报道，伊方在提高全国戒备等级后任命了海军及防空部队新指挥官。",
+      "source": "路透社",
+      "link": "https://www.reuters.com/world/middle-east/iraq-appoints-new-navy-air-defence-commanders-amid-heightened-security-alert-2026-12-27/",
+      "kind": "媒体报道",
+      "time": 1798374572000,
+      "stamp": 1798376761113,
+      "bias": 0,
+      "score": 9,
+      "reliability": 90,
+      "importance": 12,
+      "impact": 8,
+      "reason": "属于人事调整，未见新的作战命令。"
+    },
+    {
+      "title": "币安BTC现货与永续合约12小时均为主动买入占优",
+      "label": "现货与永续买盘占优",
+      "summary": "北京时间09至21时，币安BTCUSDT现货主动买入比卖出多578万USDT，昨天同期为净卖出3911万。U本位永续同期净主动买入7662万USDT。",
+      "source": "币安现货",
+      "link": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1798333200000&limit=12",
+      "kind": "统计窗口结束",
+      "time": 1798376400000,
+      "stamp": 1798376761113,
+      "bias": 1,
+      "score": 20,
+      "reliability": 60,
+      "importance": 38,
+      "impact": 28,
+      "reason": "主动买盘方向一致，现货成交额较昨天同期减少约45%。"
     }
   ],
   "macro": {
